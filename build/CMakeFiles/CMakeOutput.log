@@ -564,3 +564,5 @@ make[1]: Leaving directory '/home/er/myagv_ros/build/CMakeFiles/CMakeTmp'
 
 
 
+The target system is: Linux - 5.4.0-1073-raspi - aarch64
+The host system is: Linux - 5.4.0-1073-raspi - aarch64

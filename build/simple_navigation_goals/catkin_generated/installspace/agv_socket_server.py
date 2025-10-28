@@ -38,8 +38,9 @@ agv_stop = False
 #mc = MyCobotSocket(ip, port)
 
 plist = get_port_list()
-mc = MyCobot(plist[0],115200)
 print(plist)
+mc = MyCobot(plist[0],115200)
+
 time.sleep(0.5)
 mc.send_angles([85.42, 11.68, -25.46, 1.93, 86.13, 0], 50)
 time.sleep(1)
@@ -95,14 +96,14 @@ class MapNavigation:
         pose.header.stamp.secs = 0
         pose.header.stamp.nsecs = 0
         pose.header.frame_id = 'map'
-        pose.pose.pose.position.x =1.64721035957
-        pose.pose.pose.position.y =-0.288786113262
+        pose.pose.pose.position.x =0.8387279510498047
+        pose.pose.pose.position.y =-0.6098330020904541
         pose.pose.pose.position.z = 0.0
         q = quaternion_from_euler(0, 0, 1.57)  
         pose.pose.pose.orientation.x = 0.0
         pose.pose.pose.orientation.y = 0.0
-        pose.pose.pose.orientation.z =  -0.0233597553256
-        pose.pose.pose.orientation.w = 0.999727123685
+        pose.pose.pose.orientation.z =  -0.038671455820525794
+        pose.pose.pose.orientation.w = 0.9992519794850151
         pose.pose.covariance = [0.25, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.25, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 
          0.0,0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 
          0.0,0.0, 0.0, 0.0, 0.06853892326654787]
@@ -117,14 +118,14 @@ class MapNavigation:
         pose.header.stamp.secs = 0
         pose.header.stamp.nsecs = 0
         pose.header.frame_id = 'map'
-        pose.pose.pose.position.x =-0.0153614878654
-        pose.pose.pose.position.y =0.724431753159
+        pose.pose.pose.position.x =-0.6725276708602905
+        pose.pose.pose.position.y =0.6894652247428894
         pose.pose.pose.position.z = 0.0
         q = quaternion_from_euler(0, 0, 1.57)  
         pose.pose.pose.orientation.x = 0.0
         pose.pose.pose.orientation.y = 0.0
-        pose.pose.pose.orientation.z = 0.723028311988
-        pose.pose.pose.orientation.w = 0.690818398758
+        pose.pose.pose.orientation.z = 0.7011911218394106
+        pose.pose.pose.orientation.w = 0.7129733590069048
         pose.pose.covariance = [0.25, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.25, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0,
          0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0,
          0.0, 0.0, 0.0, 0.0, 0.0,  0.06853892326654787]
@@ -248,8 +249,8 @@ def pub_vel(x, y , theta):
 
 if __name__ == '__main__':
    
-    goal_1 = [(0.671085000038147,-0.4165283441543579,-0.10369022164215055,0.9946096409827333)]
-    goal_2 = [(-0.502000510692596,0.24115687608718872,0.6639723171662613,0.7477571544538144)]
+    goal_1 = [(0.5401108860969543,-0.3805197477340698,-0.07230888829345247,0.997382286123914)]
+    goal_2 = [(-0.6996243000030518,0.1809840053319931,0.6859779865585821,0.7276222934717117)]
 
     map_navigation = MapNavigation()
     #server_ip = '192.168.1.101'

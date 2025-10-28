@@ -2,7 +2,7 @@
 
     <include file="$(find myagv_navigation)/launch/gmapping.launch"/>
 
-    <node pkg="rviz" type="rviz" name="rviz" args="-d $(find myagv_navigation)/rviz/gmapping.rviz"/>
+    #<node pkg="rviz" type="rviz" name="rviz" args="-d $(find myagv_navigation)/rviz/gmapping.rviz"/>
 
 <!--    <node pkg="robot_pose_ekf" type="robot_pose_ekf" name="robot_pose_ekf">-->
 <!--      <param name="output_frame" value="odom"/>-->

@@ -409,7 +409,7 @@ def move_to_center():
         
         #rotate and go forward
         rot_once(_dir, time_gap_input = 1, sp = 1, notIgnoreQR = False)
-        front_once(time_gap= l/100 * l_time_ratio , sp = 0.5)
+        front_once(time_gap= l/100 * l_time_ratio , sp = 0.29)
         
         #rotate back
         rot_once(-_dir, time_gap_input = 0.8, sp = 1, notIgnoreQR = False)
@@ -440,7 +440,7 @@ def main_process(first_dir = 1):
 
     print ("Step 3")   
     # step 3: 
-    max_towards_times = 4
+    max_towards_times = 3
     min_towards_range = 20
 
     rot_once(1, 1 ,0,0)
